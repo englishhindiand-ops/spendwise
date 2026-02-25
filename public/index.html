@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SpendWise</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>SpendWise</h1>
+
+        <!-- Upload Section -->
+        <div class="upload-box">
+            <form id="uploadForm" class="upload-section" enctype="multipart/form-data">
+                <label for="statement" class="file-label" id="fileLabel">Upload Your PhonePe Statement</label>
+                <input type="file" id="statement" name="statement" accept=".pdf,.csv" required>
+
+                <div class="button-row">
+                    <button type="submit" class="analyze-btn">Analyze</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Results Section -->
+        <div class="results-box" id="resultsBox" style="display: none;">
+
+            <!-- Summary Cards -->
+            <div class="summary-cards">
+                <div class="summary-card">
+                    <h2>Total Spend</h2>
+                    <h1 id="totalSpend">₹0</h1>
+                </div>
+                <div class="summary-card">
+                    <h2>Top Category</h2>
+                    <h1 id="topCategory">-</h1>
+                </div>
+                <div class="summary-card">
+                    <h2>Average Spend</h2>
+                    <h1 id="averageSpend">₹0</h1>
+                </div>
+                <div class="summary-card">
+                    <h2>Number of Transactions</h2>
+                    <h1 id="numTransactions">0</h1>
+                </div>
+            </div>
+
+            <!-- Table -->
+            <div id="tableDiv"></div>
+            <div id="message" class="slide-fade"></div>
+
+            <!-- Pie Chart -->
+            <div class="chart-container slide-fade">
+                <canvas id="spendChart"></canvas>
+            </div>
+
+            <div class="insights-box" id="insightsBox"></div>
+        </div>
+
+    </div>
+
+    <script src="/node_modules/chart.js/dist/chart.umd.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
