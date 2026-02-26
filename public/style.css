@@ -89,6 +89,8 @@ h1::after {
     text-align: center;
     box-shadow: 0 15px 40px rgba(37,99,235,0.15);
     transition: 0.3s ease;
+    display: flex;
+    align-items: center;
 }
 
 .upload-box:hover {
@@ -109,7 +111,10 @@ input[type="file"] {
     cursor: pointer;
     font-weight: 600;
     transition: 0.3s ease;
-    display: inline-block;
+    display: block;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
 }
 
 .file-label:hover {
@@ -187,17 +192,22 @@ table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 20px;
+    table-layout: fixed;
 }
 
 th {
     background: linear-gradient(135deg, #3b82f6, #2563eb);
     color: white;
     padding: 12px;
+    word-wrap: break-word;
+    text-overflow: ellipsis;
 }
 
 td {
     padding: 10px;
     border-bottom: 1px solid #e5e7eb;
+    word-wrap: break-word;
+    text-overflow: ellipsis;
 }
 
 tr:last-child td {
@@ -213,7 +223,7 @@ tr:hover {
     margin: 30px auto;
 }
 
-@media only screen and (max-width: 600px) {
+@media only screen and (max-width: 680px) {
     .summary-cards {
         flex-direction: column;
     }
