@@ -107,9 +107,9 @@ form.addEventListener("submit", async function(e) {
                     label: "Spending by Category",
                     data: Object.values(categoryTotals),
                     backgroundColor: [
-                        "#55d3f0",
-                        "#135e91",
-                        "rgb(4, 54, 89)",
+                        "#d72658",
+                        "#5f43e9",
+                        "rgb(181, 19, 132)",
                         "#4CAF50",
                         "#9C27B0",
                         "#FF9800"

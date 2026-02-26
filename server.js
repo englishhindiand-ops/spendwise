@@ -41,7 +41,7 @@ app.post("/upload", upload.single("statement"), async (req, res) => {
         function categorize(description) {
             const text = description.toLowerCase();
 
-            if (text.includes("swiggy") || text.includes("zomato") || (text.includes("bistro") || text.includes("zepto")) || (text.includes("blinkit") || text.includes("instamart")) || text.include("minutes"))
+            if (text.includes("swiggy") || text.includes("zomato") || (text.includes("bistro") || text.includes("zepto")) || (text.includes("blinkit") || text.includes("instamart")) || text.includes("minutes"))
                 return "Food";
 
             if (text.includes("uber") || text.includes("ola") || (text.includes("rapido") || text.includes("indrive")))
