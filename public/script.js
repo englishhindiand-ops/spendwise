@@ -108,7 +108,7 @@ form.addEventListener("submit", async function(e) {
                     data: Object.values(categoryTotals),
                     backgroundColor: [
                         "#d72658",
-                        "#5f43e9",
+                        "#f9f503",
                         "rgb(181, 19, 132)",
                         "#4CAF50",
                         "#9C27B0",
